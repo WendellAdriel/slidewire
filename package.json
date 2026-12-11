@@ -8,6 +8,6 @@
     "browser:install": "playwright install chromium"
   },
   "dependencies": {
-    "puppeteer": "^25.3.0"
+    "puppeteer": "^26.0.0"
   }
 }
